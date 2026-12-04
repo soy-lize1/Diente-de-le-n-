@@ -282,14 +282,14 @@ footer h2 {
     </div>
 
     <img
-    src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Taraxacum_officinale_002.JPG"
+    src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800&q=80"
     alt="Flor amarilla de diente de león">
 </section>
 
 <section id="conocela">
     <div class="about">
         <img
-        src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Taraxacum_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-196.jpg"
+        src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?w=800&q=80"
         alt="Ilustración botánica del diente de león">
 
         <div>
@@ -438,14 +438,14 @@ footer h2 {
     </div>
 
     <div class="gallery">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Taraxacum_officinale_002.JPG"
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800&q=80"
         alt="Flor de diente de león">
 
-        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Taraxacum_officinale_001.JPG"
+        <img src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?w=800&q=80"
         alt="Semillas de diente de león">
 
-        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Taraxacum_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-196.jpg"
-        alt="Ilustración de la planta">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=80"
+        alt="Planta en campo">
     </div>
 </section>
 
